@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXUCChartsWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXUCChartsWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXUCCharts",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXUCCharts-5.0.0.xcframework.zip",
-			checksum: "ba57dc03245ce191d2647c71dd704b1368f780dc363f859d9cf85baa7cb0639c"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXUCCharts-5.0.4.xcframework.zip",
+			checksum: "8781329bd2a599f7295d718a7d679c487266d11b0d2c8c028c3b7dfc8e0708bf"
 		)
 	]
 )
